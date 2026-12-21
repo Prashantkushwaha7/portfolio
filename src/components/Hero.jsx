@@ -132,7 +132,7 @@ const Hero = () => {
               </motion.a>
 
               <motion.a
-                href="/resume"
+                href="https://drive.google.com/file/d/1gchmsxNXHrILpARyIjDuJ2MalYgCYMEH/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-tertiary-cta"
